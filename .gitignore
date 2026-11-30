@@ -3,3 +3,4 @@ week04/restore-check
 guestbook.zip
 .env
 guestbook/k8s/secret.yaml
+__pycache__/
