@@ -11,3 +11,15 @@
 - [5주차 - 도커 w/ GitHub Issue](./week05/)
 - [6주차 - Dockerfile](./week06/)
 - [7주차 - Docker Compose](./week07/)
+
+---
+
+- [9주차 - Kubernetes](./week09/)
+- [10주차 - Kubernetes 배포와 서비스](./week10/)
+- [11주차 - Kubernetes 설정과 상태 점검](./week11/)
+- [12주차 - GitHub Actions](./week12/)
+- [13주차 - GitOps](./week13/)
+
+---
+
+- [14주차 - 프로젝트 발표](./project)
